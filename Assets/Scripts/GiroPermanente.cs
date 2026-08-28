@@ -58,7 +58,7 @@ public class GiroPermanente : Spawneable
 		if (collision.body == m_PlayerBody && !bouncing)
 		{
 			Vector3 up = Vector3.up;
-			m_PlayerBody.velocity = Vector3.zero;
+			m_PlayerBody.linearVelocity = Vector3.zero;
 			m_PlayerBody.AddForce((up - m_Collision.contacts[0].normal) * bounceForce);
 			Invoke("BounceBack", 0.05f);
 			bouncing = true;

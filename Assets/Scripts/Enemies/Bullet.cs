@@ -86,6 +86,6 @@ public class Bullet : Spawneable
 		base.Destroy();
 
 		if (GetComponent<Rigidbody>())
-			GetComponent<Rigidbody>().velocity = Vector3.zero;
+			GetComponent<Rigidbody>().linearVelocity = Vector3.zero;
 	}
 }

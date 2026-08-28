@@ -43,7 +43,7 @@ public class Particle : Spawneable
 		Rigidbody rb = GetComponent<Rigidbody>();
 		MeshRenderer meshRenderer = GetComponent<MeshRenderer>();
 
-		rb.velocity = orientation * speed;
+		rb.linearVelocity = orientation * speed;
 		
 		rb.useGravity = gravity;
 
@@ -72,7 +72,7 @@ public class Particle : Spawneable
 			);
 
 		Rigidbody rb = GetComponent<Rigidbody>();
-		rb.velocity = xRotation * zRotation * orientation * speed;
+		rb.linearVelocity = xRotation * zRotation * orientation * speed;
 	}
 
 	void OnDrawGizmos()
